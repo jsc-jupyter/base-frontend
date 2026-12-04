@@ -41,7 +41,7 @@
   {%- set ns.show_hpc_link = false %}
   {%- if user and auth_state %}
     {%- set ns.last_idp = auth_state.get("oauth_user", auth_state).get("last_idp", "none") %}
-    {%- if auth_state.get("oauth_user", auth_state).get("last_idp", "none") == "https://login.helmholtz.de/oauth2/token" %}
+    {%- if ns.last_idp != "https://judoor.fz-juelich.de/oauth2/access_token" %}
       {# Two Cases should trigger the hpc hint:
         1. No JupyterLabs for now
         2. JupyterLabs has an HPC System in user_options
