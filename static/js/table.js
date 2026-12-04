@@ -128,7 +128,7 @@ require(["jquery", "utils"], function (
   }
 
   const kubeSystems = _getKubeSystems();
-  const dockerSystem = _getDockerSystems();
+  const dockerSystems = _getDockerSystems();
 
   function _getKubeFlavorSystems() {
     return Object.keys(systemConfig).filter(system => {
