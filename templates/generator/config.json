@@ -1,9 +1,13 @@
 {
   "service_name": "Jupyter-JSC",
-  "dps_service_description": "Instance for Jupyter application provided by the Juelich Supercomputing Centre (JSC).",
-  "dps_version": "1.1",
-  "contact_html": "common/contact.html",
+  "dps_service_description": "Instance for Jupyter application provided by the Jülich Supercomputing Centre (JSC). Users sign in via JSC-Login; the Service can be used by everyone who can authenticate via JSC-Login. The available resources and systems may depend on the selected login variant (identity provider).",
+  "dps_main": "jupyter_dps.jinja2",
+  "dps_version": "1.2",
+  "dps_last_review": "2026-12-09",
+  "imprint_main": "jupyter_imprint.jinja2",
+  "imprint_service_description": "Jupyter-JSC is a web-based Jupyter service provided by the Jülich Supercomputing Centre (JSC). Users sign in via JSC-Login; the Service can be used by everyone who can authenticate via JSC-Login. The available resources and systems may depend on the selected login variant (identity provider).",
+  "leader_communication": "Large-Scale Data Science (LSDS)",
+  "contact_html": "jupyter_contact.jinja2",
   "contact_plain": "common/contact.txt",
-  "dps_last_review": "2026-01-28",
   "html_closing": ""
 }
