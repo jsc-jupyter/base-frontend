@@ -45,6 +45,7 @@ jobs:
             --doc_type dps \
             --data_type html \
             --config templates/generator/config.json \
+            --extra-template-dir templates/generator/extra \
             --out templates/generator/dps_content.html \
           || (
             echo "Generation failed, restoring old file"
@@ -54,6 +55,7 @@ jobs:
             --doc_type imprint \
             --data_type html \
             --config templates/generator/config.json \
+            --extra-template-dir templates/generator/extra \
             --out templates/generator/imprint_content.html \
           || (
             echo "Generation failed, restoring old file"
